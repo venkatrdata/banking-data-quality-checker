@@ -1,0 +1,4 @@
+transaction_id,customer_id,amount,transaction_type,transaction_date
+1004,504,-500,DEBIT,2026-12-02
+1006,506,0,DEBIT,2026-12-03
+1008,508,1800,INVALID,2026-12-04

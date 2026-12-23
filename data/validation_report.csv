@@ -1,0 +1,4 @@
+transaction_id,error_reason
+1004,Negative amount
+1006,Zero amount
+1008,Invalid transaction type
